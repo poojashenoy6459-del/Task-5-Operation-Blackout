@@ -1,6 +1,7 @@
 # Task-5-Operation-Blackout
 
-#**🔍Operation Blackout – Decoding the Hidden Message**
+
+# 🔍 Operation Blackout – Decoding the Hidden Message
 The objective of this task was to decode a hidden message stored in a NumPy array using **Python, NumPy and Matplotlib**.
 The encoded data initially appeared as a sequence of numbers. By applying different array transformations and visualizing the results, I successfully uncovered the hidden message.
 
